@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/play-store/graphics/feature-graphic-1024x500.png" alt="My Vehicle Service Book" width="640">
+</p>
+
 # 🏍️ My Vehicle Service Book
 
 A simple, fully offline Android app to track service and maintenance for your bikes and scooty: oil changes, general services, part changes, repairs and costs, with reminders when something is due.
@@ -90,11 +94,7 @@ gradlew.bat assembleDebug
 ./gradlew assembleDebug
 ```
 
-The APK is created at:
-
-```
-app/build/outputs/apk/debug/app-debug.apk
-```
+The APK is created at `app/build/outputs/apk/debug/app-debug.apk`.
 
 Run the unit tests:
 
@@ -102,7 +102,11 @@ Run the unit tests:
 gradlew.bat testDebugUnitTest
 ```
 
-## Install on your phone
+### Release build (Google Play)
+
+See [docs/play-store/DEPLOY.md](docs/play-store/DEPLOY.md) for creating an upload key, building `app-release.aab` and publishing on Google Play. Store listing text is in [docs/play-store/listing.md](docs/play-store/listing.md).
+
+## Install the debug APK on your phone
 
 1. Copy `app-debug.apk` to your phone (USB cable, Google Drive, WhatsApp and so on).
 2. Open the file on your phone.
@@ -119,8 +123,13 @@ app/src/main/java/com/sethu/vehicleservice/
 ├── reminders/   WorkManager workers, notifications, scheduling
 ├── ui/          Compose screens, view models, theme, navigation
 └── util/        Date, km and ₹ formatting
+docs/play-store/ Play Store guide, listing text and graphics
 ```
+
+## Privacy
+
+The app collects no data. See [PRIVACY.md](PRIVACY.md).
 
 ## Feedback
 
-Have an idea or found a bug? Open an issue, or reach out to me on LinkedIn.
+Have an idea or found a bug? [Open an issue](https://github.com/SETHU0010/my-vehicle-service-book/issues), or reach out to me on LinkedIn.
